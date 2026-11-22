@@ -1,6 +1,6 @@
 // 이름, 소개와 프로젝트 목록을 수정하세요. details가 있는 프로젝트는 소개 페이지도 생성합니다.
 export const profile = {
-  name: '임동엽',
+  name: 'nu4ddi4',
   siteName: 'feentn.com',
   title: '포트폴리오',
   description: '감상 서가, 파일 서버, 한 번만 더!, 김 대리, 나 좀 밀어봐. 직접 만든 서비스와 게임을 소개합니다.',
