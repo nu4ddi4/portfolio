@@ -47,9 +47,10 @@ export async function build() {
     for (const [index, project] of detailProjects.entries()) {
       const detail = project.details;
       if (!assetPath(project.image)) throw new Error(`Invalid project image: ${project.id}`);
+      const downloadLabel = detail.downloadLabel || 'Windows 다운로드';
       const actions = [
         detail.live && externalLink(detail.live, '서비스 방문', 'action-primary'),
-        detail.download && externalLink(detail.download, 'Windows 다운로드', 'action-primary'),
+        detail.download && externalLink(detail.download, downloadLabel, 'action-primary'),
         detail.repo && externalLink(detail.repo, 'GitHub 소스', 'action-secondary'),
       ].filter(Boolean).join('');
       const gallery = (detail.gallery || []).map(item => {
@@ -63,11 +64,11 @@ export async function build() {
         facts: detail.facts.map(([label, value]) => `<div><dt>${escape(label)}</dt><dd>${escape(value)}</dd></div>`).join(''),
         features: blocks(detail.features || []),
         gallery,
-        missions: detail.missions ? `<h3 class="detail-subheading">사무실에서 맡게 될 여섯 가지 업무</h3><ol class="mission-list">${detail.missions.map(([title, body]) => `<li><h4>${escape(title)}</h4><p>${escape(body)}</p></li>`).join('')}</ol>` : '',
+        missions: detail.missions ? `<h3 class="detail-subheading">${escape(detail.missionsTitle || '사무실에서 맡게 될 여섯 가지 업무')}</h3><ol class="mission-list">${detail.missions.map(([title, body]) => `<li><h4>${escape(title)}</h4><p>${escape(body)}</p></li>`).join('')}</ol>` : '',
         implementation: detail.implementation ? `<h3 class="detail-subheading">구현에서 다룬 것들</h3><div class="implementation-list">${blocks(detail.implementation)}</div>` : '',
         controls: detail.controls ? `<h3 class="detail-subheading" id="controls-title">기본 조작</h3><div class="controls-table"><table aria-labelledby="controls-title"><thead><tr><th scope="col">입력</th><th scope="col">동작</th></tr></thead><tbody>${detail.controls.map(([key, action]) => `<tr><th scope="row">${escape(key)}</th><td>${escape(action)}</td></tr>`).join('')}</tbody></table></div>` : '',
         playNote: detail.playNote ? `<p>${escape(detail.playNote)}</p>` : '',
-        connections: [detail.live && externalLink(detail.live, '서비스 방문'), detail.download && externalLink(detail.download, 'Windows 다운로드 · 최신 릴리스'), detail.repo && externalLink(detail.repo, 'GitHub · 소스 코드'), detail.sourceUrl && externalLink(detail.sourceUrl, detail.sourceLabel)].filter(Boolean).join(''),
+        connections: [detail.live && externalLink(detail.live, '서비스 방문'), detail.download && externalLink(detail.download, `${downloadLabel} · 최신 릴리스`), detail.repo && externalLink(detail.repo, 'GitHub · 소스 코드'), detail.sourceUrl && externalLink(detail.sourceUrl, detail.sourceLabel)].filter(Boolean).join(''),
         nextProject: `<a href="${escape(next.url)}"><span>다음 프로젝트 <span aria-hidden="true">→</span></span><strong>${escape(next.title)}</strong></a>`,
       };
       const html = render(template, {
