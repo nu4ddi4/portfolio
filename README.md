@@ -3,8 +3,8 @@
 서비스와 게임을 소개하는 첫 화면, 네 프로젝트의 상세 페이지, 페이지 마지막의 소개 섹션을 담은 개인 포트폴리오입니다.
 
 - 사이트: https://feentn.com
-- 프로젝트: 감상 서가, 파일 서버, 한 번만 더! (OneMoreTry), 김 대리, 나 좀 밀어봐 (office-chair-game)
-- 상세 페이지: `/projects/ani/`, `/projects/dl/`, `/projects/omt/`, `/projects/chair/`
+- 프로젝트: 감상 서가, 파일 서버, 한 번만 더! (OneMoreTry), Tiny Office (small-business)
+- 상세 페이지: `/projects/ani/`, `/projects/dl/`, `/projects/omt/`, `/projects/tiny-office/` (옛 `/projects/chair/`는 새 주소로 리다이렉트)
 - 배포: GitHub `nu4ddi4/portfolio` → Cloudflare Pages `nu4ddi4-portfolio`
 
 ## 실행
@@ -41,7 +41,7 @@ npm run preview
 
 `details`가 있는 프로젝트는 `/projects/{id}/`에 정적 상세 페이지를 생성합니다. 현재 네 프로젝트는 카드의 **더 알아보기**를 통해 상세 페이지로 이동하고, 상세 페이지에서 서비스·GitHub·다운로드 링크로 연결됩니다. 상세 문구는 `public/content.js`의 `details`에서 수정합니다. `lead`와 `overview`는 짧은 소개, `features`·`implementation`·`controls`는 작업 상세, `live`·`repo`·`download`·`sourceUrl`은 연결 영역입니다. 기술 스택·실적·제작 기간은 확인된 내용만 추가하세요.
 
-OMT 타이틀·플레이 이미지는 원본 저장소의 `docs/images/`에서 가져왔습니다. chair 표지는 게임 화면이 아닌 소개 일러스트입니다.
+OMT 타이틀·플레이 이미지는 원본 저장소의 `docs/images/`에서 가져왔습니다. OMT의 `download`는 `releases/latest`로 최신 정식 릴리스를 가리킵니다. Tiny Office 표지는 게임 화면이 아닌 소개 일러스트이며, 배포 빌드가 아직 없어 다운로드 링크 대신 저장소의 설치·서버 안내 문서로 연결합니다. 상세 페이지의 작업 목록 제목과 다운로드 버튼 문구는 `details.missionsTitle`·`details.downloadLabel`로 바꿀 수 있고, 없으면 기본값을 씁니다.
 
 이름과 프로젝트는 빌드 시 HTML에 반영됩니다. 홈은 프로젝트 → 소개가 이어지는 단일 페이지입니다. 상단의 프로젝트·소개 링크는 `#work`와 `#about`으로 스크롤하며, 별도 탭 전환이나 JavaScript 없이 동작합니다. 소개는 항상 프로젝트 목록 아래에 표시됩니다.
 

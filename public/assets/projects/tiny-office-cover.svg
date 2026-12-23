@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="cover-title">
+  <title id="cover-title">Tiny Office 프로젝트 소개 일러스트</title>
+  <rect width="1280" height="720" fill="#e6dfd6"/>
+  <path d="M0 552H1280M636 436L96 720M842 436L1280 662" stroke="#d7cfc2" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="86" y="126" fill="#78614c" font-size="17" letter-spacing="4">SMALL BUSINESS</text>
+    <text x="80" y="240" fill="#3c413b" font-size="62" font-weight="600" letter-spacing="-3">Tiny Office<tspan fill="#a95332">.</tspan></text>
+    <text x="85" y="304" fill="#786f62" font-size="20">작아진 두 사람, 함께하는 한 근무조</text>
+    <text x="85" y="336" fill="#8c8376" font-size="15">데스크톱 이름 · 책상 아래</text>
+    <text x="86" y="626" fill="#78614c" font-size="13" letter-spacing="2">3D CO-OP · THREE SHIFTS</text>
+  </g>
+
+  <ellipse cx="962" cy="672" rx="290" ry="28" fill="#d6cbbb"/>
+  <path d="M712 468H1240A14 14 0 0 1 1254 482V646A14 14 0 0 1 1240 660H712A14 14 0 0 1 698 646V482A14 14 0 0 1 712 468Z" fill="#dccbb2"/>
+  <path d="M712 468H1240A14 14 0 0 1 1254 482V494H698V482A14 14 0 0 1 712 468Z" fill="#e7dac5"/>
+  <path d="M698 634H1254V648A12 12 0 0 1 1242 660H710A12 12 0 0 1 698 648Z" fill="#cdbb9f"/>
+
+  <g>
+    <path d="M944 432H992V490H944Z" fill="#46534d"/>
+    <rect x="900" y="490" width="132" height="16" rx="8" fill="#46534d"/>
+    <rect x="906" y="490" width="120" height="7" rx="3.5" fill="#5f6f66"/>
+    <rect x="822" y="176" width="304" height="256" rx="20" fill="#5b6b61"/>
+    <rect x="838" y="192" width="272" height="224" rx="12" fill="#718274"/>
+    <g fill="#eef4ec">
+      <rect x="866" y="222" width="128" height="9" rx="4.5" opacity=".7"/>
+      <rect x="866" y="244" width="86" height="9" rx="4.5" opacity=".45"/>
+      <circle cx="884" cy="302" r="7" fill="none" stroke="#d9e6d8" stroke-width="2" opacity=".8"/>
+      <rect x="904" y="297" width="124" height="9" rx="4.5" opacity=".62"/>
+      <circle cx="884" cy="336" r="7" fill="none" stroke="#d9e6d8" stroke-width="2" opacity=".8"/>
+      <rect x="904" y="331" width="94" height="9" rx="4.5" opacity=".45"/>
+    </g>
+    <rect x="1088" y="384" width="32" height="16" rx="4" fill="#3b4742"/>
+    <g transform="translate(1112 394) rotate(20)">
+      <rect x="-16" y="-9" width="18" height="18" rx="2" fill="#c9c4ba"/>
+      <rect x="0" y="-12" width="78" height="24" rx="6" fill="#4a6f8f"/>
+      <rect x="16" y="-5" width="24" height="10" rx="2" fill="#88a7c1" opacity=".8"/>
+    </g>
+  </g>
+
+  <g>
+    <g transform="rotate(-5 1010 560)">
+      <rect x="968" y="512" width="104" height="66" rx="4" fill="#f6f1e7"/>
+      <g fill="#d3c8b6">
+        <rect x="976" y="528" width="70" height="6" rx="3"/>
+        <rect x="976" y="544" width="50" height="6" rx="3"/>
+        <rect x="976" y="560" width="60" height="6" rx="3"/>
+      </g>
+    </g>
+    <g transform="rotate(6 1090 560)">
+      <rect x="1060" y="520" width="92" height="60" rx="4" fill="#efe7d8"/>
+      <g fill="#d8ccb8">
+        <rect x="1072" y="536" width="60" height="6" rx="3"/>
+        <rect x="1072" y="552" width="42" height="6" rx="3"/>
+      </g>
+    </g>
+    <path d="M950 572H1170L1158 604H962Z" fill="#d9a84e"/>
+    <path d="M962 598H1158L1154 608H966Z" fill="#b7852f"/>
+  </g>
+
+  <g>
+    <ellipse cx="752" cy="620" rx="28" ry="6" fill="#c9bba4"/>
+    <g transform="translate(746 620) scale(1.1)">
+      <path d="M-5 0V-34M10 0V-34" stroke="#44443e" stroke-width="8" stroke-linecap="round"/>
+      <ellipse cx="-8" cy="2" rx="10" ry="4" fill="#33332f"/>
+      <ellipse cx="13" cy="2" rx="10" ry="4" fill="#33332f"/>
+      <g transform="rotate(-6 60 -48)">
+        <rect x="34" y="-70" width="52" height="42" rx="3" fill="#f6f1e7"/>
+        <rect x="43" y="-58" width="34" height="5" rx="2.5" fill="#d3c8b6"/>
+        <rect x="43" y="-49" width="26" height="5" rx="2.5" fill="#d3c8b6"/>
+        <rect x="43" y="-40" width="30" height="5" rx="2.5" fill="#d3c8b6"/>
+      </g>
+      <rect x="-14" y="-76" width="36" height="48" rx="12" fill="#b7704f"/>
+      <path d="M-8 -68L32 -60M14 -48L32 -40" stroke="#a25f3f" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="4" cy="-90" r="13" fill="#eddcc6"/>
+      <path d="M-9 -92a13 13 0 0 1 26 0Z" fill="#4a4a44"/>
+    </g>
+  </g>
+
+  <g>
+    <ellipse cx="904" cy="624" rx="26" ry="6" fill="#c9bba4"/>
+    <g transform="translate(900 624) scale(1.08) scale(-1 1)">
+      <path d="M-5 0V-34M10 0V-34" stroke="#44443e" stroke-width="8" stroke-linecap="round"/>
+      <ellipse cx="-8" cy="2" rx="10" ry="4" fill="#33332f"/>
+      <ellipse cx="13" cy="2" rx="10" ry="4" fill="#33332f"/>
+      <rect x="-14" y="-74" width="36" height="46" rx="12" fill="#5b6b61"/>
+      <path d="M-10 -66L-24 -52M20 -68L36 -50" stroke="#4b5a51" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="3" cy="-88" r="13" fill="#eddcc6"/>
+      <path d="M-10 -90a13 13 0 0 1 26 0Z" fill="#4a4a44"/>
+    </g>
+  </g>
+</svg>
